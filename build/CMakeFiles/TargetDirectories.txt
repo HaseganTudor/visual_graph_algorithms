@@ -1,0 +1,3 @@
+/home/tudor/proiect_grafuri/build/CMakeFiles/main.dir
+/home/tudor/proiect_grafuri/build/CMakeFiles/edit_cache.dir
+/home/tudor/proiect_grafuri/build/CMakeFiles/rebuild_cache.dir
